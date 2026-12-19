@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Interface text uses US spelling: "Copy behavior" in Settings, "favorites" in the pin hints, "catalog" in the reset confirmation.
+
 ## 1.4.2
 
 - The right-click menu on selected text can copy every tweet link in it at once, one per line, each converted with your default. A link that appears twice, or on both twitter.com and x.com, is copied once.
