@@ -153,7 +153,7 @@
   },
   "sameServiceAs": {
     "message": "Same service as $name$",
-    "description": "Settings: badge on a catalogue redirector that is another name for one already listed. $name$ is a redirector name.",
+    "description": "Settings: badge on a catalog redirector that is another name for one already listed. $name$ is a redirector name.",
     "placeholders": {
       "name": {
         "content": "$1"
@@ -701,7 +701,7 @@
     "description": "Settings, Reset to defaults?: text of the <h2>."
   },
   "resetHint": {
-    "message": "Every setting goes back to how xIT installs: {1}, nothing pinned. Any redirector you added yourself is removed, and so is any catalogue entry you took. This cannot be undone.",
+    "message": "Every setting goes back to how xIT installs: {1}, nothing pinned. Any redirector you added yourself is removed, and so is any catalog entry you took. This cannot be undone.",
     "description": "Settings, Reset to defaults?: <p> whose {1}, {2}... are markup kept in place."
   },
   "resetCancel": {
@@ -721,68 +721,68 @@
     "description": "Settings, Default redirector: text of the <p>."
   },
   "panelCopy": {
-    "message": "Copy behaviour",
-    "description": "Settings, Copy behaviour: text of the <h2>."
+    "message": "Copy behavior",
+    "description": "Settings, Copy behavior: text of the <h2>."
   },
   "switchButton": {
     "message": "Show a button on every tweet",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchButtonHint": {
     "message": "A split button in the action bar: click copies with the default, the chevron opens the full list. Right-click or long-press also opens it.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "switchHijack": {
     "message": "Rewrite X's own “Copy link”",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchHijackHint": {
     "message": "X's native share menu returns the redirected URL, so both routes give you the same thing.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "switchStrip": {
     "message": "Strip tracking parameters",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchStripHint": {
     "message": "Drops {1} and similar share telemetry.",
-    "description": "Settings, Copy behaviour: <i> whose {1}, {2}... are markup kept in place."
+    "description": "Settings, Copy behavior: <i> whose {1}, {2}... are markup kept in place."
   },
   "switchToast": {
     "message": "Confirm copies with a toast",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchToastHint": {
     "message": "A brief banner showing exactly what landed on the clipboard.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "switchMenu": {
     "message": "Right-click menu on tweet links",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchMenuHint": {
     "message": "Copy or open any tweet link anywhere on the web, not just on X.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "switchMenuAll": {
     "message": "Show every redirector in the right-click menu",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "switchMenuAllHint": {
     "message": "Off by default, which lists your default and your pinned entries. On, it lists everything you have enabled, grouped, which can run to a couple of dozen items.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "fieldCopyFormat": {
     "message": "Copy as",
-    "description": "Settings, Copy behaviour: text of the <b>."
+    "description": "Settings, Copy behavior: text of the <b>."
   },
   "fieldCopyFormatHint": {
     "message": "How the link is written out. Opening a link in a tab is not affected.",
-    "description": "Settings, Copy behaviour: text of the <i>."
+    "description": "Settings, Copy behavior: text of the <i>."
   },
   "copyFormatExample": {
     "message": "Example: {1}",
-    "description": "Settings, Copy behaviour: <p> whose {1}, {2}... are markup kept in place."
+    "description": "Settings, Copy behavior: <p> whose {1}, {2}... are markup kept in place."
   },
   "panelRedirectors": {
     "message": "Redirectors",
@@ -813,7 +813,7 @@
     "description": "Settings, Redirectors: text of the <option>."
   },
   "pinHint": {
-    "message": "Pin your favourites to keep them first. Use Move up and Move down to order pinned entries. The star still selects your default.",
+    "message": "Pin your favorites to keep them first. Use Move up and Move down to order pinned entries. The star still selects your default.",
     "description": "Settings, Redirectors: text of the <p>."
   },
   "morePickerHint": {
@@ -941,7 +941,7 @@
     "description": "Popup: text of the <div>."
   },
   "popupPinHint": {
-    "message": "Pin your favourites. Reorder them in Settings.",
+    "message": "Pin your favorites. Reorder them in Settings.",
     "description": "Popup: text of the <p>."
   },
   "popupSwitchButton": {
